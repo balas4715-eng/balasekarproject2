@@ -1,0 +1,82 @@
+.form{
+    border: 2px solid grey;
+    margin-left: 25%;
+    width: 60%;
+    margin-top: 60px;
+    text-align: center;
+    background-color:seashell;
+}
+.oiii{
+    margin-left: 20px;
+    padding-top: 10px;
+}
+.iii{
+    width: 290px;
+    outline: none;
+    height: 40px;
+}
+.bt1 button{
+    height: 50px;
+    width: 50px;
+    margin-left: 25px;
+    margin-bottom: 5px;
+    margin-top: 5px;
+    background-color:rgb(120, 117, 117);
+   
+}
+.abttable{
+    background-color: rgb(188, 113, 63);
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.abttable td{
+    padding-left:10px ;
+    padding-top: 10px;
+    
+
+}
+.abttable tr:hover{
+    cursor: pointer;
+}
+.abttable p{
+    text-align: center;
+}
+.acs{
+    margin-bottom: 10px;
+    background-color: rgb(188, 113, 63);
+    border-radius: 4px;
+}
+.abic td {
+    padding: 10px;
+    padding-bottom: 40px;
+    font-size: larger;
+}
+.ftic{
+    padding-top: 20px;
+    padding-bottom: 30px;
+}
+.fticfb{
+    margin-left: 43%;
+}
+.ftictw{
+    margin-left: 20px;
+}
+.fticwh{
+    margin-left: 20px;
+}
+.fticyt{
+    margin-left: 20px;
+    
+}
+.pppplo{
+    display: flex;
+    flex-wrap: wrap;
+    width: 95vw;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    padding: 20px;
+}
+.popo{
+    flex-grow: 1;
+}
